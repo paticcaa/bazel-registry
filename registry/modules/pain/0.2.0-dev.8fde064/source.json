@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/paticcaa/pain/archive/8fde0645688d155581d62b138b57c75c06e329c8.tar.gz",
+  "strip_prefix": "pain-8fde0645688d155581d62b138b57c75c06e329c8",
+  "integrity": "sha256-AFFbWuqd55EDZ4/OggWQZQRYpzrNDr7yY812MoaWVPU=",
+  "patch_strip": 1,
+  "patches": {
+    "sdk-build.patch": "sha256-b8BqH4/2Y/vASNPcIcN4STUcoKdiS3uTokhibI0wDY8="
+  }
+}

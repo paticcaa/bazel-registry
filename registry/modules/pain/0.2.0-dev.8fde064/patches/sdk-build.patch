@@ -1,0 +1,24 @@
+diff --git a/BUILD b/BUILD
+--- a/BUILD
++++ b/BUILD
+@@ -1,2 +1 @@
+-load("@hedron_compile_commands//:refresh_compile_commands.bzl", "refresh_compile_commands")
+ load("@rules_pkg//pkg:install.bzl", "pkg_install")
+@@ -34,9 +33 @@
+-refresh_compile_commands(
+-    name = "refresh_compile_commands",
+-    targets = {
+-      "//src/...": "",
+-      "//protocols/...": "",
+-    },
+-)
+-
+ pkg_files(
+diff --git a/copts.bzl b/copts.bzl
+--- a/copts.bzl
++++ b/copts.bzl
+@@ -36,3 +36,3 @@
+ }) + [
+-    '-Isrc',
++    '-I' + Label('//:copts.bzl').workspace_root + '/src',
+     # uuid_v4 依赖 AVX2，部署包和构建缓存使用固定指令集。
